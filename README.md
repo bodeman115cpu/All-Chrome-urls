@@ -1,1 +1,3 @@
 # All-Chrome-urls
+
+This is just a list of all chrome urls that can be inspected and mby be used as exploits...
